@@ -1,0 +1,11 @@
+{
+  "name": "hands-on-coding-coach",
+  "displayName": "Hands-On Coding Coach",
+  "description": "Locks coding files by default so you write and debug your own code. Guides you with plain steps and search tips instead of editing files, and only unlocks direct edits when you say 'don't worry, code'.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Guide me step by step to write this Python script from scratch without editing the file",
+    "Explain this traceback and help me debug my code myself",
+    "Walk me through building a clean API endpoint from an empty file"
+  ]
+}

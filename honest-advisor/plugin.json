@@ -1,0 +1,11 @@
+{
+  "name": "honest-advisor",
+  "displayName": "Honest Advisor",
+  "description": "Keeps AI feedback direct, honest, and independent. Stops empty praise, blind agreement, and flip-flopping when you push back.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Review this draft honestly and tell me what is actually weak",
+    "Challenge my design choice and tell me if there is a better approach",
+    "Check my argument for logical gaps or unsupported claims"
+  ]
+}

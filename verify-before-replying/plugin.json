@@ -1,0 +1,11 @@
+{
+  "name": "verify-before-replying",
+  "displayName": "Verify Before Replying",
+  "description": "Requires live web checks, recent date filtering, exact source links, and clear unverified labels for jobs, prices, product versions, and current information.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Find remote software engineer jobs posted in the last 7 days and verify each link is still open",
+    "Check the current pricing and latest version of this tool from its official page",
+    "Verify whether these deadlines or news updates are still current on the live site"
+  ]
+}
